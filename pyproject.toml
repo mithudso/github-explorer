@@ -13,7 +13,7 @@ license-files = ["LICENSE", "NOTICE.md"]
 dependencies = [
     "textual>=8,<9",
     "rich>=13",
-    "textual-tty>=0.4,<0.5",
+    "textual-tty>=0.4,<0.7",
 ]
 keywords = ["github", "gh", "tui", "textual", "terminal"]
 

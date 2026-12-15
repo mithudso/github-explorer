@@ -4,15 +4,15 @@ requires-python = ">=3.11"
 
 [[package]]
 name = "bittty"
-version = "0.1.4"
+version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pywinpty", marker = "sys_platform == 'win32'" },
     { name = "wcwidth" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/c9/c48fb1a0e861455321f1df92b0eef84a526c455c13f45bc444eb57cae663/bittty-0.1.4.tar.gz", hash = "sha256:f94c634363a9d9493f8d7ffd3c7f2d40b70ff7c21537be7df425f47d37427e9d", size = 94312, upload-time = "2026-07-30T10:52:22.844Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1b/ad/420ebb32c026d619705192a49bfff526b4dab070b8d7a2ac0c6ed1b2fb95/bittty-0.6.1.tar.gz", hash = "sha256:f5c952b8182a580fe295bc333cd477cea8a56e5c6933705db3a805f7ff1a2264", size = 382928, upload-time = "2026-12-13T17:24:25.164Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/52/fcb5cade2f32172e2ab17bfa15df55c40f6d41a57c5dcd499f6d9f57b37a/bittty-0.1.4-py3-none-any.whl", hash = "sha256:844721d9ace85993101e2dfd59875465afc4cd9017e0ccf444d4c6a9e9ac6dd9", size = 110268, upload-time = "2026-07-30T10:52:21.568Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/32/6f11744c25564ea63647b5c4af35c1978a8f4b54966bf78b1e2c48646852/bittty-0.6.1-py3-none-any.whl", hash = "sha256:6c2b6063ad019e5677091e83f0e8e1add3d6c3b74c7400967f9b18ab53c36498", size = 444357, upload-time = "2026-12-13T17:24:23.815Z" },
 ]
 
 [[package]]
@@ -46,7 +46,7 @@ dev = [
 requires-dist = [
     { name = "rich", specifier = ">=13" },
     { name = "textual", specifier = ">=8,<9" },
-    { name = "textual-tty", specifier = ">=0.4,<0.5" },
+    { name = "textual-tty", specifier = ">=0.4,<0.7" },
 ]
 
 [package.metadata.requires-dev]
@@ -302,16 +302,16 @@ wheels = [
 
 [[package]]
 name = "textual-tty"
-version = "0.4.0"
+version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bittty" },
     { name = "pywinpty", marker = "sys_platform == 'win32'" },
     { name = "textual" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fd/7f/3f0685a8f1d5502a79b8e964959397a233ce7909cae89fe314216e5f6c76/textual_tty-0.4.0.tar.gz", hash = "sha256:4ec0922bc01a1452c5d9036c0713305587a8a2f52f3b38582ed2d78ab9278804", size = 14531, upload-time = "2026-07-22T00:15:28.578Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8b/38/ed34169b76ac1369a38400a177195a763e31b2dd53998db1b69162d5b799/textual_tty-0.6.1.tar.gz", hash = "sha256:ddd7f09191bf843655876d2909ac4fd314553d70a9cc1b80ffbf60d926c6a05b", size = 17289, upload-time = "2026-12-12T11:50:29.412Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/48/312a3f6190730ecb4fa341a4e4219ffe1552bb9007637c4db980afc05242/textual_tty-0.4.0-py3-none-any.whl", hash = "sha256:4dba7766c97a5df5a73689b781e80eacd1048ca905948089c8f6e2e82c1f0275", size = 17852, upload-time = "2026-07-22T00:15:27.459Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/62/b319bd6b017590bdf3e3a98e04a705fdd6f1111692bbb58f6081aaa265ea/textual_tty-0.6.1-py3-none-any.whl", hash = "sha256:34c34a8cbc1d3e856464e2dd049e6d35f4115f59aa696c9db11c4a2e60ec0c5d", size = 20770, upload-time = "2026-12-12T11:50:28.318Z" },
 ]
 
 [[package]]
